@@ -14,4 +14,5 @@ You can **[install Java 13.0.5 here](https://www.azul.com/downloads/zulu-communi
 ### 2️⃣ Edit the config.ts
 
 In order to make Britta run properly you have to create a new file called `config.ts` in the `src/` folder. <br>
+There is a `config.example.ts` file provided at that very location. Use that file as a blueprint for your configuration
 
