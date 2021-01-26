@@ -20,9 +20,14 @@ There is a `config.example.ts` file provided at that very location. Use that fil
 
 Install the necessary npm packages in your terminal: `npm i`
 
-### 5️⃣ Start Britta
+### 5️⃣ Setup MongoDB
+
+If you don't have a MongoDB account yet just head over to **[mongodb.com](https://www.mongodb.com)** and create your free account. Then create a new Project and a Cluster. Finally create a new Database inside that Cluster. Copy your connection-string and paste it into the `config.ts` file. You can find the connection-string by clicking `Connect Cluster` -> `Connect your application` -> select `Node.js` from the dropdown menu.
+Common error fixes are changing the Network-Access to 0.0.0.0/0 which means that everybody can connect to the database with your connection string.
+
+### 6️⃣ Start Britta
 
 Starting Britta should be as easy as typing `npm start` in your terminal 
 
-### Thank you for using Britta
+### 🎉 Thank you for using Britta
 
